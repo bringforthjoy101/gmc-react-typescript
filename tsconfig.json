@@ -1,0 +1,60 @@
+{
+  // TypeScript configuration for React project
+  "compilerOptions": {
+    // Target modern JavaScript (ES6+)
+    "target": "ES6",
+
+    // Use ESNext module system for modern imports/exports
+    "module": "ESNext",
+
+    // Enable all strict type-checking options for maximum type safety
+    "strict": true,
+
+    // Support JSX syntax and preserve it for React
+    "jsx": "react-jsx",
+
+    // Module resolution strategy for Node.js-style imports
+    "moduleResolution": "node",
+
+    // Allow importing JSON files as modules
+    "resolveJsonModule": true,
+
+    // Ensure consistent casing in file names
+    "forceConsistentCasingInFileNames": true,
+
+    // Enable interoperability between CommonJS and ES modules
+    "esModuleInterop": true,
+
+    // Skip type checking of declaration files for faster compilation
+    "skipLibCheck": true,
+
+    // Allow default imports from modules with no default export
+    "allowSyntheticDefaultImports": true,
+
+    // Generate source maps for debugging
+    "sourceMap": true,
+
+    // Specify library files to include in compilation
+    "lib": ["ES6", "DOM", "DOM.Iterable"],
+
+    // Base directory for resolving non-relative module names
+    "baseUrl": ".",
+
+    // Output directory for compiled files
+    "outDir": "./dist"
+  },
+
+  // Files and folders to include in compilation
+  "include": [
+    "src/**/*",
+    "*.tsx",
+    "*.ts"
+  ],
+
+  // Files and folders to exclude from compilation
+  "exclude": [
+    "node_modules",
+    "dist",
+    "build"
+  ]
+}
